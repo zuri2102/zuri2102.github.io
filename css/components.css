@@ -147,12 +147,37 @@
 /* Cartridge Grid */
 .cartridge-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--spacing-lg);
   width: 100%;
-  max-width: 800px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: var(--spacing-lg);
+}
+
+.project-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg) var(--spacing-lg) 0;
+}
+
+.project-filter {
+  border: 2px solid var(--color-green);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--color-gray);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  padding: 0.45rem 0.8rem;
+}
+
+.project-filter.is-active,
+.project-filter:hover {
+  background-color: var(--color-green);
+  color: var(--color-orange);
 }
 
 @media (max-width: 600px) {
@@ -245,7 +270,7 @@
 
 /* About Blocks */
 .about-block-container {
-  max-width: 800px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: var(--spacing-lg);
   display: flex;

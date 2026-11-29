@@ -39,10 +39,16 @@
 
 /* Individual Project Page */
 .project-detail-layout {
-  max-width: 800px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: var(--spacing-lg);
   width: 100%;
+  align-items: flex-start;
+}
+
+.project-detail-layout > .btn-back {
+  align-self: flex-start;
+  width: fit-content;
 }
 
 .project-title {
@@ -50,6 +56,7 @@
   font-family: var(--font-display);
   font-size: 3rem;
   text-align: center;
+  width: 100%;
   margin-bottom: var(--spacing-lg);
 }
 
@@ -59,6 +66,7 @@
   line-height: 1.6;
   padding: 0;
   transition: color var(--theme-fade-duration) ease;
+  width: 100%;
 }
 
 /* Rich text formatting within project content */

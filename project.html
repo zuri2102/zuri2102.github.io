@@ -41,6 +41,16 @@
 
   <script src="js/config.js"></script>
   <script src="js/interactions.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="data/projects/huawei-ipod.js"></script>
+  <script src="data/projects/rislab.js"></script>
+  <script src="data/projects/tartan-auv.js"></script>
+  <script src="data/projects/gameboy.js"></script>
+  <script src="data/projects/spot-on.js"></script>
+  <script src="data/projects/honey-haven.js"></script>
+  <script src="data/projects/sir-jester.js"></script>
+  <script src="data/projects/bellsprout-lamp.js"></script>
+  <script src="data/projects/beaver-works.js"></script>
   <script src="data/projects.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -52,11 +62,14 @@
         return;
       }
 
-      const project = siteProjects.find(p => p.id === projectId);
+      const project = window.siteProjects.find(p => p.id === projectId);
       if (project) {
         document.title = `Zuri Ye - ${project.title}`;
         document.getElementById('project-title').textContent = project.title;
-        document.getElementById('project-content').innerHTML = project.content;
+        fetch(`data/${project.writeup.replace('./', '')}`)
+          .then(response => response.text())
+          .then(markdown => { document.getElementById('project-content').innerHTML = marked.parse(markdown); })
+          .catch(() => { document.getElementById('project-content').innerHTML = '<p>Unable to load this writeup. Run the site through a local web server.</p>'; });
       } else {
         document.getElementById('project-title').textContent = "Project Not Found";
       }
