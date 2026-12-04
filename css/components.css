@@ -464,6 +464,10 @@
     text-align: center;
   }
 
+  #about-container > .about-text-block:first-child + .about-code-wrapper {
+    margin-top: 2rem;
+  }
+
   .about-head {
     float: none;
     display: block;
