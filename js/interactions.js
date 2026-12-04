@@ -115,6 +115,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
 });
 
+window.addEventListener('load', () => {
+  const fontsReady = document.fonts?.ready || Promise.resolve();
+  fontsReady.then(() => document.body.classList.add('page-ready'));
+});
+
 window.addEventListener('pageshow', () => {
   document.body.classList.remove('page-fade-out');
 });

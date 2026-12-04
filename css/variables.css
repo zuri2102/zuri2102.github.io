@@ -31,7 +31,7 @@
   /* Home Page Specific Settings */
   --home-content-offset-y: -7rem;
   --home-name-font-size: 5rem;
-  --home-name-margin-top: -1rem;
+  --home-name-margin-top: -3rem;
   --home-name-margin-bottom: 0rem;
   --resume-btn-font-size: 1.5rem;
   --resume-btn-padding: 1rem 1rem;
@@ -46,6 +46,7 @@
   /* About Page Specific Settings */
   --about-text-color: var(--color-gray);
   --about-heading-color: var(--color-orange);
+  --about-head-color: var(--color-gray);
 
   /* Interaction Timings for Retro Press */
   --press-scale-hover: scale(1.06);
@@ -64,4 +65,5 @@
   --color-text-main: var(--color-cream);
   --color-page-text: var(--color-cream);
   --about-text-color: var(--color-cream);
+  --about-head-color: var(--color-gray);
 }

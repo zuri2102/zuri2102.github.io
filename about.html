@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
+<body class="about-page">
 
   <nav class="global-nav">
     <ul class="nav-links">
@@ -57,7 +57,7 @@
           div.className = 'about-code-wrapper';
           
           div.innerHTML = `
-            <div class="about-code-header">.yaml</div>
+            <div class="about-code-header">${block.language || 'txt'}</div>
             <div class="about-code-block">
               <div class="code-content">${block.content}</div>
             </div>
@@ -67,6 +67,15 @@
       });
 
       renderLineNumbers();
+
+      const bio = document.querySelector('.about-bio');
+      if (bio) {
+        const headImage = new Image();
+        const showPage = () => document.body.classList.add('about-ready');
+        headImage.onload = showPage;
+        headImage.onerror = showPage;
+        headImage.src = 'assets/sprites/head.png';
+      }
     });
   </script>
 </body>

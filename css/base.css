@@ -34,7 +34,15 @@ main {
   display: flex;
   flex-direction: column;
   transition: opacity var(--page-fade-duration) ease;
-  animation: page-fade-in var(--page-fade-duration) ease;
+}
+
+body main {
+  opacity: 0;
+  animation: none;
+}
+
+body.page-ready main {
+  animation: page-fade-in var(--page-fade-duration) ease forwards;
 }
 
 body.page-fade-out main,
