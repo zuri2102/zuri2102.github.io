@@ -358,8 +358,8 @@
   background: url('../assets/sprites/head.png') center / contain no-repeat;
   -webkit-shape-outside: url('../assets/sprites/head.png');
   shape-outside: url('../assets/sprites/head.png');
-  shape-image-threshold: 0.01;
-  shape-margin: 1rem;
+  shape-image-threshold: 0.1;
+  shape-margin: 12px;
 }
 
 @media (max-width: 600px) {
@@ -455,6 +455,22 @@
 
   #about-container > .about-text-block:first-child + .about-code-wrapper {
     margin-top: 2rem;
+  }
+}
+
+/* Use the stacked layout on portrait viewports, even when they are wider than a phone. */
+@media (max-aspect-ratio: 1/1) {
+  .about-bio {
+    text-align: center;
+  }
+
+  .about-head {
+    float: none;
+    display: block;
+    width: min(60vw, 16rem);
+    margin: 0 auto 1.5rem;
+    shape-outside: none;
+    -webkit-shape-outside: none;
   }
 }
 
