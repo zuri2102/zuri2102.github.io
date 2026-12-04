@@ -460,6 +460,10 @@
 
 /* Use the stacked layout on portrait viewports, even when they are wider than a phone. */
 @media (max-width: 1000px), (max-aspect-ratio: 1/1) {
+  #about-container > .about-text-block:first-child .text-content {
+    text-align: center;
+  }
+
   .about-bio {
     text-align: center;
   }
