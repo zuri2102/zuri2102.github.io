@@ -30,9 +30,10 @@
 
 .home-name {
   color: var(--color-orange);
-  font-family: var(--font-display);
+  font-family: var(--font-body);
+  font-weight: 700;
   font-size: var(--home-name-font-size);
-  margin-top: var(--home-name-margin-top);
+  margin-top: 1rem;
   margin-bottom: var(--home-name-margin-bottom);
   text-align: center;
 }
